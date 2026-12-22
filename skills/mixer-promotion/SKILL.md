@@ -20,10 +20,10 @@ Use for business mixers. For Banda Lonchera, workshops, ribbon cuttings or galas
 4. Draft two opt-in SMS messages with verified short links. Check provider character limits and opt-out requirements after insertion.
 5. Prepare a board sharing kit with flyer, two captions, Story text, suggested dates and link instructions.
 6. Suggest launch two to three weeks ahead, spotlight one week ahead and final reminder one or two days ahead. Adjust to available time and check previous sends.
-7. Link drafts to the existing SHCC Asana task. Social work generally goes to Sumeen with English instructions. Event page and email/SMS work generally goes to Vivian with Spanish instructions. Confirm current ownership.
+7. Create or reuse the SHCC parent task, assign Leo for oversight and use the agreed due date. Link the folder, approved flyer and drafts. Assign a social promotion subtask to Sumeen with English instructions. Verify her access to the source folder and files. Event page and email/SMS work generally goes to Vivian with Spanish instructions. Confirm current ownership.
 
 ## Review and execution
-Check all facts, language, links, flyer readability and consent. Preserve official logos. Staff may adapt within an approved delegated brief. Draft creation alone does not authorize sending or scheduling. Record actual publication and scheduling status and flag blockers.
+Ask Sumeen to use the flyer and captions as guidance, double-check date, time, location and RSVP, and scan the QR code to verify the public registration page. Flag discrepancies before posting. After verification and authorization, let her choose appropriate social accounts and formats. Vary the angles across launch, host spotlight, networking benefits and final reminder. Record scheduled or published links in Asana. Check all facts, language, links, flyer readability and consent. Preserve official logos. Staff may adapt within an approved delegated brief. Draft creation alone does not authorize sending or scheduling. Record actual publication and scheduling status and flag blockers.
 
 ## Human SOP
 SOP — SHCC Mixer Promotion in Notion: https://app.notion.com/p/43e8fc7bf24981d49bbcf5b9fef7cfa7
