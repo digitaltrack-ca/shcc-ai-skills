@@ -7,7 +7,7 @@ This repository stores reusable Solano Hispanic Chamber of Commerce operating sk
 - Shared standards may be added later, but do not force one event type's process onto another.
 
 ## How to use
-Read the relevant skill before carrying out its workflow. For a recurring **Banda Lonchera** promotion, use `skills/banda-lonchera-promotion/SKILL.md`.
+Read the relevant skill before carrying out its workflow. For a recurring **Banda Lonchera** promotion, use `skills/banda-lonchera-promotion/SKILL.md`. For a business mixer, use `skills/mixer-promotion/SKILL.md`.
 
 ## Standards
 - Verify each month's event facts from current sources; never reuse previous dates, venues, speakers or prices.
@@ -24,4 +24,6 @@ Read the relevant skill before carrying out its workflow. For a recurring **Band
 | --- | --- |
 | [banda-lonchera-promotion](skills/banda-lonchera-promotion/SKILL.md) | Monthly Banda Lonchera promotion including event listing, social, email/SMS and Asana coordination |
 
-Other event types (mixers, workshops, ribbon cuttings) will be added as separate skills.
+| [mixer-promotion](skills/mixer-promotion/SKILL.md) | Business mixer promotion |
+
+Other event types (workshops, ribbon cuttings) may be added as separate skills.

@@ -10,7 +10,9 @@ This repository follows the same skills-folder convention as [DigitalTrack AI Sk
 | --- | --- |
 | [Banda Lonchera Promotion](skills/banda-lonchera-promotion/SKILL.md) | Prepare and coordinate monthly Banda Lonchera event-page, social media, email, SMS, Google Drive and Asana work |
 
-Future skills: mixers, workshops, ribbon cuttings and other SHCC workflows.
+| [Mixer Promotion](skills/mixer-promotion/SKILL.md) | Business mixer social, email, SMS and board sharing preparation |
+
+Future skills: workshops, ribbon cuttings and other SHCC workflows.
 
 ## Usage
 
