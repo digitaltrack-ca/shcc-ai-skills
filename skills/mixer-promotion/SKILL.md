@@ -25,5 +25,10 @@ Use for business mixers. For Banda Lonchera, workshops, ribbon cuttings or galas
 ## Review and execution
 Ask Sumeen to use the flyer and captions as guidance, double-check date, time, location and RSVP, and scan the QR code to verify the public registration page. Flag discrepancies before posting. After verification and authorization, let her choose appropriate social accounts and formats. Vary the angles across launch, host spotlight, networking benefits and final reminder. Record scheduled or published links in Asana. Check all facts, language, links, flyer readability and consent. Preserve official logos. Staff may adapt within an approved delegated brief. Draft creation alone does not authorize sending or scheduling. Record actual publication and scheduling status and flag blockers.
 
+## Instagram recap photo check
+For every Instagram recap image, prepare a 1080 × 1350 or 1080 × 1080 canvas. Fit the full group photo with margins when needed; avoid cutting off faces or heads. Preview each slide in Instagram or Publer before publishing, checking the feed and profile crop. Keep Facebook versions separate when their framing differs.
+
+For a published carousel, consider removing a poorly cropped slide. Obtain approval before removing or reposting live content. Leave the Facebook version unchanged if it looks good.
+
 ## Human SOP
 SOP — SHCC Mixer Promotion in Notion: https://app.notion.com/p/43e8fc7bf24981d49bbcf5b9fef7cfa7
